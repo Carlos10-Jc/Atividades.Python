@@ -1,0 +1,12 @@
+def avaliar_media(n1, n2, n3):
+    media = (n1 + n2 + n3) / 3
+    if media >= 7:
+        situacao = "Aprovado"
+    elif media >= 5:
+        situacao = "Recuperação"
+    else:
+        situacao = "Reprovado"
+    return media, situacao
+resultado = avaliar_media(8, 7, 6)
+print("Média:", resultado[0])
+print("Situação:", resultado[1])
